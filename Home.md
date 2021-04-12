@@ -42,16 +42,20 @@
             <li>Pilas</li>
             <li>Yogures</li>
         </ul>
+        <img src="https://cdn.pixabay.com/photo/2017/08/05/11/16/logo-2582748_1280.png" alt="Logotipo de HTML5" width="300px"/>
+
         <br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/>
         <footer id="footer">
             <h1>Footer</h1>
-            <a href="https://www.w3schools.com/">w3schools</a>
+            <a href="https://www.w3schools.com/" target="_blank">w3schools</a>
+            <a href="#">Enlace Muerto</a>
         </footer>
         
 
 
     </body>
 </html>
+
 
 
 
