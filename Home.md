@@ -1,3 +1,67 @@
 # Bienvenido a la wiki de Mi-Repositorio, por Marcos Morán.
 
+# Pruebas de HTML
+
+<html>
+    <head>
+
+    </head>
+
+    <body>
+        <h1>Lorem</h1>
+        <h2>ipsum </h2>
+        <h3>dolor</h3>
+        <h4>sit amet</h4>
+        <br/>
+        <a href="#footer">Ir al footer</a>
+
+        <p><strong>Receta pizza</strong></p>
+        <ol start="3">
+            <li>Preparar la mezcla<br/>
+                <ul>
+                    <li>5 gramos de levadura</li>
+                    <li>150 ml de agua para disolver la levadura</li>
+                    <li>Un vaso de aceite</li>
+                    <li>300 gramos de harina</li>
+                    <li>Sal al gusto</li>
+                </ul>
+            </li>
+            <li>Dejar reposar 1 hora</li>
+            <li>Amasar</li>
+            <li>Colocar la cobertura</li>
+            <li>Cocinar en el horno</li>
+            <li>Servir</li>
+        </ol>
+
+
+        <p><strong>Lista de la compra</strong></p>
+        <ul>
+            <li>Huevos</li>
+            <li>Leche</li>
+            <li>Pasta</li>
+            <li>Pilas</li>
+            <li>Yogures</li>
+        </ul>
+        <br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/>
+        <footer id="footer">
+            <h1>Footer</h1>
+            <a href="https://www.w3schools.com/">w3schools</a>
+        </footer>
+        
+
+
+    </body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
 <a href="https://htmlpreview.github.io/?https://github.com/MarcosMC17/Mi-Repositorio/blob/master/InstalarLayout/InstalarANSIAmericano.html">Enlace al tutorial de instalación el ANSI Americano</a> :es::gb:
