@@ -6,7 +6,7 @@
 [CSS TRICKS](https://css-tricks.com/snippets/css/complete-guide-grid/)<br/><br/>
 
 
-[Live Share](https://prod.liveshare.vsengsaas.visualstudio.com/join?2C87795C031DB3C4D72709E7021A913B71C5)
+
 # Pruebas de HTML
 
 <html>
