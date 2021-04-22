@@ -3,8 +3,8 @@
 [HORARIO CON TABLAS](https://github.com/MarcosMC17/Mi-Repositorio/blob/master/Horario.html)<br/>
 [MUESTRAS DE FORMULARIOS](https://github.com/MarcosMC17/Mi-Repositorio/tree/master/Formularios)<br/>
 [MUESTRAS DE LISTAS ORDENADAS Y DESORDENADAS](https://github.com/MarcosMC17/Mi-Repositorio/tree/master/Listas)<br/>
-[CSS TRICKS](https://css-tricks.com/snippets/css/complete-guide-grid/)<br/><br/>
-
+[CSS TRICKS GRID](https://css-tricks.com/snippets/css/complete-guide-grid/)<br/><br/>
+[CSS TRICKS FLEXBOX]{https://css-tricks.com/snippets/css/a-guide-to-flexbox/}<br/><br/>
 
 
 # Pruebas de HTML
