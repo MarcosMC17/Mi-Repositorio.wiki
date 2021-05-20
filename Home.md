@@ -7,4 +7,7 @@
 [CSS TRICKS FLEXBOX](https://css-tricks.com/snippets/css/a-guide-to-flexbox/)<br/>
 [GOOGLE FONTS LINKS](https://www.w3schools.com/howto/howto_google_fonts.asp)<br/><br/>
 
-<a href="https://htmlpreview.github.io/?https://github.com/MarcosMC17/Mi-Repositorio/blob/master/InstalarLayout/InstalarANSIAmericano.html">Enlace al tutorial de instalación el ANSI Americano</a> :es::gb:
+<a href="https://htmlpreview.github.io/?https://github.com/MarcosMC17/Mi-Repositorio/blob/master/InstalarLayout/InstalarANSIAmericano.html">Enlace al tutorial de instalación el ANSI Americano</a> :es::gb:<br/><br/>
+
+
+[INVITACIÓN A SLACK](https://join.slack.com/t/desarrollodea-hz88073/shared_invite/zt-qrkn9a81-TN0TeCX3m1BKdtSZn53Ezg)<br/>
